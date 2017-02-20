@@ -1,13 +1,11 @@
-Welcome to the Java wiki!
-
-`public class HelloWorld
+Welcome to the Java wiki
+````public class HelloWorld{
+    public static void main(String[] args)
 {
-     public static void main(String[] args)
-     {
-         System.out.println("HelloWorld");
-     }
-}`
-
+    System.out.println("HelloWorld");
+    }
+}
+````
 *  文件名要有类名（class）相匹配
 * 记得书写{ }
 *   大小写
